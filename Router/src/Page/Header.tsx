@@ -1,0 +1,15 @@
+function Header() {
+  return (
+    <div className="bg-white h-16 flex items-center justify-between px-8">
+        <h1 className="font-bold text-2xl">#VANLIFE</h1>
+        <div className="flex items-center justify-center gap-5 text-[#4D4D4D] text-lg">
+            <h1 className="relative inline-block cursor-pointer transition-colors duration-700 hover:!text-black after:content-[''] after:absolute after:left-0 after:bottom-0 after:h-[1px] after:w-0 after:bg-black after:transition-all after:duration-700 hover:after:w-full"
+            >About</h1>
+            <h1 className="relative inline-block cursor-pointer transition-colors duration-700 hover:!text-black after:content-[''] after:absolute after:left-0 after:bottom-0 after:h-[1px] after:w-0 after:bg-black after:transition-all after:duration-700 hover:after:w-full"
+            >Vans</h1>
+        </div>
+    </div>
+  )
+}
+
+export default Header

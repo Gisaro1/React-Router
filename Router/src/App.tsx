@@ -1,6 +1,9 @@
+import Header from "./Page/Header"
 function App() {
   return (
-    <div className="bg-amber-300 h-screen">App</div>
+    <div className="bg-red-700 min-h-screen">
+      <Header></Header>
+    </div>
   )
 }
 
