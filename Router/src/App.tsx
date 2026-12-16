@@ -1,18 +1,7 @@
-import { createBrowserRouter,RouterProvider,Outlet } from "react-router-dom"
-import Header from "./Page/Header"
-import Footer from "./Page/Footer"
+import { createBrowserRouter,RouterProvider} from "react-router-dom"
 import MainContent from "./Page/MainContent"
-function Layout() {
-  return (
-    <div className="bg-red-700 min-h-screen flex flex-col justify-between">
-      <Header></Header>
-      <main className="grow">
-        <Outlet />
-      </main>
-      <Footer></Footer>
-    </div>
-  )
-}
+import About from "./Page/About"
+import Layout from "./Layout"
 
 const router = createBrowserRouter([
   {
@@ -25,13 +14,9 @@ const router = createBrowserRouter([
       },
       {
         path: "about",
-        element: <div className="text-white p-4">About Page Content</div>,
+        element: <About></About>,
       },
     ]
-  },
-  {
-    path:'/',
-    element:<Footer/>
   }
 ])
 function App() {
