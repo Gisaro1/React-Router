@@ -1,3 +1,4 @@
+import { NavLink } from 'react-router-dom'
 import Background from '../Page/Assets/image 53.png'
 function MainContent() {
   return (
@@ -10,7 +11,7 @@ function MainContent() {
             <p className='pt-4 text-xl pb-8'>
                 Add adventure to your life by joining the #vanlife movement. Rent the perfect van to make your perfect road trip.
             </p>
-            <button className='bg-[#FF8C38] w-124 p-3 rounded-lg'>Find your van</button>
+            <NavLink to="/vans" className='bg-[#FF8C38] w-124 p-3 rounded-lg'>Find your van</NavLink>
         </div>
     </div>
   )
