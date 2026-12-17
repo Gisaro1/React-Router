@@ -3,7 +3,7 @@ import { createServer, Model } from "miragejs"
 
 createServer({
     models: {
-        vans: Model,
+        van: Model,
     },
 
     seeds(server) {
@@ -18,13 +18,13 @@ createServer({
     routes() {
         this.namespace = "api"
 
-        this.get("/vans", (schema, request) => {
-            return schema.vans.all()
+        this.get("/vans", (schema) => {
+            return schema.all("van")
         })
         
         this.get("/vans/:id", (schema, request) => {
             const id = request.params.id
-            return schema.vans.find(id)
+            return schema.find("van", id)
         })
     }
 })

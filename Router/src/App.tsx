@@ -3,6 +3,7 @@ import MainContent from "./Page/MainContent"
 import About from "./Page/About"
 import Vans from "./Page/Vans"
 import Layout from "./Layout"
+import './Page/Server'
 
 const router = createBrowserRouter([
   {
