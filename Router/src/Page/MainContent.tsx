@@ -2,7 +2,7 @@ import Background from '../Page/Assets/image 53.png'
 function MainContent() {
   return (
     <div style={{ backgroundImage: `url(${Background})` }}
-      className="h-[504.7px] w-full bg-cover bg-center bg-no-repeat flex items-center justify-center text-white">
+      className="h-[543.7px] w-full bg-cover bg-center bg-no-repeat flex items-center justify-center text-white">
         <div className='w-124'>
             <p className='text-4xl font-bold flex '>
                 You got the travel plans, we got the travel vans.

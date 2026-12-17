@@ -1,6 +1,7 @@
 import { createBrowserRouter,RouterProvider} from "react-router-dom"
 import MainContent from "./Page/MainContent"
 import About from "./Page/About"
+import Vans from "./Page/Vans"
 import Layout from "./Layout"
 
 const router = createBrowserRouter([
@@ -8,14 +9,9 @@ const router = createBrowserRouter([
     path:'/',
     element:<Layout/>,
     children:[
-      {
-        index: true,
-        element: <MainContent/>,
-      },
-      {
-        path: "about",
-        element: <About></About>,
-      },
+      {index: true,element: <MainContent/>},
+      {path: "about",element: <About></About>},
+      {path: "vans",element:<Vans></Vans>}
     ]
   }
 ])

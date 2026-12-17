@@ -10,7 +10,7 @@ function About() {
             </p>
             <p className='pt-4'>Our team is full of vanlife enthusiasts who know firsthand the magic of touring the world on 4 wheels.</p>
         </div>
-        <div className='bg-[#FFCC8D] w-124 mt-8 p-4 rounded-lg'>
+        <div className='bg-[#FFCC8D] w-124 mt-8 p-4 rounded-lg mb-8'>
             <p className='font-bold text-xl w-72'>Your destination is waiting.
             Your van is ready.
             </p>
