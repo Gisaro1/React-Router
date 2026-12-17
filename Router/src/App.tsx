@@ -3,6 +3,7 @@ import MainContent from "./Page/MainContent"
 import About from "./Page/About"
 import Vans from "./Page/Vans"
 import Layout from "./Layout"
+import VanDetails from "./Page/VanDetails"
 import './Page/Server'
 
 const router = createBrowserRouter([
@@ -12,7 +13,8 @@ const router = createBrowserRouter([
     children:[
       {index: true,element: <MainContent/>},
       {path: "about",element: <About></About>},
-      {path: "vans",element:<Vans></Vans>}
+      {path: "vans",element:<Vans></Vans>},
+      {path: "vans/:id",element:<VanDetails></VanDetails>}
     ]
   }
 ])
