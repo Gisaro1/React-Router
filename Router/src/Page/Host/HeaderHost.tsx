@@ -5,7 +5,7 @@ function HeaderHost() {
       isActive ? "text-black font-bold after:w-full" : "text-[#4D4D4D] after:w-0 hover:after:w-full"
     }`
   return (
-    <nav className="gap-6 px-6 py-4  text-lg font-semibold flex items-center justify-center">
+    <nav className="bg-[#FFF7ED] gap-6 px-6 py-4  text-lg font-semibold flex items-center justify-center">
       <NavLink to="/host" end className={linkClass}>
         Dashboard
       </NavLink>

@@ -7,6 +7,8 @@ import VanDetails from "./Page/VanDetails"
 import Host from "./Page/Host"
 import LayoutHost from "./Page/Host/LayoutHost"
 import Dashboard from "./Page/Host/Dashboard"
+import Income from "./Page/Host/Income"
+import Reviews from "./Page/Host/Reviews"
 import './Page/Server'
 
 const router = createBrowserRouter([
@@ -18,12 +20,15 @@ const router = createBrowserRouter([
       {path: "about",element: <About></About>},
       {path: "vans",element:<Vans></Vans>},
       {path: "vans/:id",element:<VanDetails></VanDetails>},
-      {path: "/host",element:<Host></Host>},
+      {path: "host",element:<Host></Host>},
       {
         path:"/host",
         element:<LayoutHost></LayoutHost>,
         children:[
-          {index:true,element:<Dashboard></Dashboard>}
+          {index:true,element:<Dashboard></Dashboard>},
+          {path:"income",element:<Income></Income>},
+          {path:"reviews",element:<Reviews></Reviews>},
+          {path:"vans",element:<Vans></Vans>},
         ]
       }
     ]
