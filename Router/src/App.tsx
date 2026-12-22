@@ -9,6 +9,7 @@ import LayoutHost from "./Page/Host/LayoutHost"
 import Dashboard from "./Page/Host/Dashboard"
 import Income from "./Page/Host/Income"
 import Reviews from "./Page/Host/Reviews"
+import Hvans from "./Page/Host/Hvans"
 import './Page/Server'
 
 const router = createBrowserRouter([
@@ -28,7 +29,7 @@ const router = createBrowserRouter([
           {index:true,element:<Dashboard></Dashboard>},
           {path:"income",element:<Income></Income>},
           {path:"reviews",element:<Reviews></Reviews>},
-          {path:"vans",element:<Vans></Vans>},
+          {path:"vans",element:<Hvans></Hvans>},
         ]
       }
     ]
