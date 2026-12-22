@@ -7,22 +7,16 @@ function Header() {
         ? "text-black font-bold after:w-full"
         : "text-[#4D4D4D] after:w-0 hover:after:w-full"
     }`
-
+    const items = [{label:"host",name:"Host"},{label:"about",name:"About"},{label:"vans",name:"Vans"}]
   return (
     <header className="bg-[#FFF7ED] h-16 flex items-center justify-between px-8">
-      <Link to="/" className="font-bold text-2xl">
+      <Link to="." className="font-bold text-2xl">
         #VANLIFE
       </Link>
       <nav className="flex items-center justify-center gap-5 text-lg">
-        <NavLink to="/host" className={linkClass}>
-          Host
-        </NavLink>
-        <NavLink to="/about" className={linkClass}>
-          About
-        </NavLink>
-        <NavLink to="/vans" className={linkClass}>
-          Vans
-        </NavLink>
+        {items.map(item => (
+        <NavLink to={item.label} key={item.label} end = {item.label === 'host'} className={linkClass}>{item.name}</NavLink>
+        ))}
       </nav>
     </header>
   )
